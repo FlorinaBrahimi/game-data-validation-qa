@@ -1,0 +1,9 @@
+item_id,item_name,rarity,base_price
+i-1,Item 1,RARE,100
+i-2,Item 2,EPIC,150
+i-3,Item 3,LEGENDARY,200
+i-4,Item 4,COMMON,250
+i-5,Item 5,RARE,300
+i-6,Item 6,EPIC,350
+i-7,Item 7,LEGENDARY,400
+i-8,Item 8,COMMON,450
